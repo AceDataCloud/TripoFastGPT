@@ -1,6 +1,6 @@
 {
   "name": "fastgpt-plugin-acedata-tripo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ace Data Cloud Tripo 3D for FastGPT",
   "type": "module",
   "main": "dist/index.js",
@@ -17,7 +17,7 @@
     "@fastgpt-plugin/sdk-factory": "0.0.1",
     "typescript": "5.9.3",
     "vitest": "4.0.18",
-    "zod": "4.3.6"
+    "zod": "4.6.6"
   },
   "engines": {
     "node": ">=22",
