@@ -31,10 +31,10 @@ const retrieve = createToolHandler({
 export default defineToolSet({
   manifest: {
     pluginId: 'acedataTripo',
-    version: '0.1.0',
+    version: '0.1.1',
     name: { en: 'Ace Data Cloud Tripo 3D', 'zh-CN': 'Ace Data Cloud Tripo 3D' },
     description: { en: 'Create a Tripo 3D model from text and retrieve the original task.', 'zh-CN': '根据文本生成 Tripo 3D 模型并查询原任务。' },
-    versionDescription: { en: 'Initial FastGPT release', 'zh-CN': '首个 FastGPT 版本' },
+    versionDescription: { en: 'Update bundled Zod to 4.6.6', 'zh-CN': '升级包内 Zod 至 4.6.6' },
     author: 'Ace Data Cloud',
     repoUrl: 'https://github.com/AceDataCloud/TripoFastGPT',
     tutorialUrl: 'https://github.com/AceDataCloud/TripoFastGPT#quick-start',

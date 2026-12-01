@@ -21,8 +21,8 @@ importers:
         specifier: 4.0.18
         version: 4.0.18(yaml@2.9.1)
       zod:
-        specifier: 4.3.6
-        version: 4.3.6
+        specifier: 4.6.6
+        version: 4.6.6
 
 packages:
 
@@ -1345,8 +1345,8 @@ packages:
   yoga-layout@3.2.1:
     resolution: {integrity: sha1-0tG6BvDoHC62UMPlrYsLSt3h6EM=}
 
-  zod@4.3.6:
-    resolution: {integrity: sha1-icVuCqfSsFEH2JRBIicIeIWrESo=}
+  zod@4.6.6:
+    resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
 snapshots:
 
@@ -1492,7 +1492,7 @@ snapshots:
       tsdown: 0.21.10(typescript@5.9.3)
       yaml: 2.9.1
       yazl: 3.3.1
-      zod: 4.3.6
+      zod: 4.6.6
     transitivePeerDependencies:
       - '@arethetypeswrong/core'
       - '@emnapi/core'
@@ -2374,4 +2374,4 @@ snapshots:
 
   yoga-layout@3.2.1: {}
 
-  zod@4.3.6: {}
+  zod@4.6.6: {}
